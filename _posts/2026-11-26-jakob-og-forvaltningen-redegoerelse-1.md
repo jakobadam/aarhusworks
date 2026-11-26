@@ -1,11 +1,8 @@
 ---
-title: "Jakob & Forvaltningen: 20 mio kr til øget støjdæmpning - redegørelse 1"
+title: "Jakob & Forvaltningen: MTMs Redegørelse 1"
 author: Giber Ringvej Gruppen - Jakob Aarøe Dam
 categories: vejstøj
-description: "En tegneserie om de 20 millioner til øget støjdæmpning langs Giber Ringvej. Replikkerne bygger på kommunens og rådgiverens egne dokumenter, og kilderne står under striben."
 ---
-
-Kommunen har brugt de 20 mio. kr. til øget støjdæmpning langs Giber Ringvej på støjvolde, siger den. Men hvad står der i kommunens egne papirer om voldene?
 
 [![Tegneserie i otte felter, Jakob & Forvaltningen. Forvaltningen: Rambøll har vurderet sagen. Puljen er brugt på støjvolde. Jakob peger på en flad vold med et skilt, hvor der står affald: Den der? Forvaltningen: Ja. Jakob læser op: Jeres egen afgørelse kalder den et anlæg til bortskaffelse af affald. Forvaltningen: Det betyder dog ikke, at den ikke kan have en støjdæmpende effekt. Jakob: En støjvold skal have en dokumenteret støjdæmpende effekt, jævnfør Rambøll. Hvad tror du tilsynet mener om det? Forvaltningen: Bare rolig, vi fører selv tilsyn.](/assets/giber-ringvej/stribe/jakob-og-forvaltningen-1-stoejvolde.png)](/assets/giber-ringvej/stribe/jakob-og-forvaltningen-1-stoejvolde.png)
 
