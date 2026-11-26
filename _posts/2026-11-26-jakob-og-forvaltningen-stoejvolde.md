@@ -1,5 +1,5 @@
 ---
-title: "Jakob & Forvaltningen: støjvolden"
+title: "Jakob & Forvaltningen: 20 mio kr til øget støjdæmpning - redegørelse 1"
 author: Giber Ringvej Gruppen - Jakob Aarøe Dam
 categories: vejstøj
 description: "En tegneserie om de 20 millioner til øget støjdæmpning langs Giber Ringvej. Replikkerne bygger på kommunens og rådgiverens egne dokumenter, og kilderne står under striben."
