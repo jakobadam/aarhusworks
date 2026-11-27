@@ -2,7 +2,7 @@
 title: "Jakob & Forvaltningen: MTMs Redegørelse 1"
 author: Giber Ringvej Gruppen - Jakob Aarøe Dam
 categories: vejstøj
-description: "Det gik de 20 mio. kr. … til?"
+description: "Det gik de 20 mio. kr. til?"
 ---
 
 [![Tegneserie i otte felter, Jakob & Forvaltningen. Forvaltningen: Rambøll har vurderet sagen. Puljen er brugt på støjvolde. Jakob peger på en flad vold med et skilt, hvor der står affald: Den der? Forvaltningen: Ja. Jakob læser op: Jeres egen afgørelse kalder den et anlæg til bortskaffelse af affald. Forvaltningen: Det betyder dog ikke, at den ikke kan have en støjdæmpende effekt. Jakob: En støjvold skal have en dokumenteret støjdæmpende effekt, jævnfør Rambøll. Hvad tror du tilsynet mener om det? Forvaltningen: Bare rolig, vi fører selv tilsyn.](/assets/giber-ringvej/stribe/jakob-og-forvaltningen-1-stoejvolde.png)](/assets/giber-ringvej/stribe/jakob-og-forvaltningen-1-stoejvolde.png)
