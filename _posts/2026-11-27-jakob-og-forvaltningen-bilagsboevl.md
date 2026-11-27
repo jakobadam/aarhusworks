@@ -1,7 +1,8 @@
 ---
-title: "Jakob & Forvaltningen: Hvad gik de 20 mio. kr. til?"
+title: "Jakob & Forvaltningen: Sådan undgår man bilagsbøvl"
 author: Giber Ringvej Gruppen - Jakob Aarøe Dam
 categories: vejstøj
+description: "Hvor er regnskabet?"
 ---
 
 [![Tegneserie i fire felter, Jakob & Forvaltningen. Jakob: Kan I konkret pege på, hvad de 20 mio. kr. til øget støjdæmpning er gået til? Forvaltningen: Lad mig se … Det har vi desværre ikke ført regnskab over, så det kan vi desværre ikke sige. Jakob: Genialt. Forvaltningen: Hvad? Jakob: Intet regnskab. Intet bilagsbøvl.](/assets/giber-ringvej/stribe/jakob-og-forvaltningen-2-hvad-gik-de-til.png)](/assets/giber-ringvej/stribe/jakob-og-forvaltningen-2-hvad-gik-de-til.png)
