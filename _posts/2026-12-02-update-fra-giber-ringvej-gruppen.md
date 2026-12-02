@@ -2,8 +2,6 @@
 title: "Update fra Giber Ringvej Gruppen"
 author: Giber Ringvej Gruppen - Jakob Aarøe Dam et al.
 categories: vejstøj
-redirect_from:
-  - /vejstøj/2026/11/30/update-fra-giber-ringvej-gruppen.html
 description: "Rumlestriberne på Giber Ringvej mellem rundkørslerne i Mårslet er væk – tak for det. 
 Men spørgsmålene om de 20 mio. kr., træerne og asfalten er stadig ubesvarede."
 ---
