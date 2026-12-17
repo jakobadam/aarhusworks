@@ -26,13 +26,13 @@ Kort: [Rambølls oversigtsplan S0053, 2. maj 2019][s0053]. S9 er indtegnet uden 
 | **S2** · Torshøjvej/Hovedvejen | <span class="st st-uafklaret">Uafklaret</span> · [notat 2019, s. 3][tilpas-torshoej] | <span class="st st-har">✓</span> [Ansøgning][s2] | <span class="st st-har">✓</span> [201901865][lz865][^s2] |
 | **S3** · Kølsmosevej, nord | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s3] | <span class="st st-har">✓</span> [201901866][lz866] |
 | **S4** · Landevejen, vest | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s4] · fredskovsdispensation <span class="st st-ny st-omtalt">Omtalt</span>[^fredskov] | <span class="st st-har">✓</span> [201901867][lz867] · [868][lz868] · [869][lz869] |
-| **S5** · Landevejen, øst | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s5] | <span class="st st-har">✓</span> [201901870][lz870] · [871][lz871] · ca. 500 m² <span class="st st-ny st-uafklaret">Uafklaret</span>[^s5] |
+| **S5** · Landevejen, øst | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s5] | <span class="st st-har">✓</span> [201901870][lz870] · [871][lz871] |
 | **S6** · Sønderbro | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s6] | <span class="st st-har">✓</span> [201901872][lz872] · [873][lz873] · [874][lz874] |
 | **S7** · Tingskovvej | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s7] | <span class="st st-har">✓</span> [201901876][lz876] · [877][lz877] |
 | **S8** · Nymarksvej 42, matr. 18b, nord for vejen | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s8-ans] | <span class="st st-har">✓</span> [201901879][lz879] · [881][lz881] |
 | **S9** · Beder Landevej 210, Tofteparken | <span class="st st-uafklaret">Uafklaret</span> · [notat 2019, s. 12][tilpas-beder] | <span class="st st-mangler">Mangler</span> · ansøgningen kom ind til kommunen 2. september 2019, jf. [tilladelsen][lz3654] | <span class="st st-har">✓</span> [201903654][lz3654] |
 
-De fleste tilladelser gælder den del af volden, der ligger på én matrikel, og angiver voldens samlede areal. Tilsammen dækker de hele arealet af hver vold undtagen S5, hvor ca. 500 m² ikke er placeret på en matrikel.
+De fleste tilladelser gælder den del af volden, der ligger på én matrikel, og angiver voldens samlede areal. Tilsammen dækker de voldenes arealer.
 
 For S1, S2 og S9 har vi kun kommunens [notat af 23. juli 2019][tilpas-vurdering]. Det konkluderer, at tilpasningerne af vejprojektet *"ikke kræver fornyet screening"* af projektet. Notatet er ikke en screeningsafgørelse for de enkelte volde. Det indeholder ingen klagevejledning.
 
@@ -64,7 +64,7 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 
 **Ny anmodning**
 
-3. Alle dokumenter med blåt mærke, herunder fredskovsdispensationen for S4 og oplysning om, hvor de sidste ca. 500 m² af S5 ligger, og om der er givet tilladelse til dem. Findes et dokument ikke, beder vi om oplysning om det.
+3. Alle dokumenter med blåt mærke, herunder fredskovsdispensationen for S4. Findes et dokument ikke, beder vi om oplysning om det.
 4. Det eksisterende kort eller den eksisterende opgørelse, der viser, hvilke af de 19 markeringer der indgår i Rambølls 16 volde. Findes der ikke et sådant dokument, beder vi om oplysning om det. [Rambølls overslag, s. 3][overslag]
 
 ## Noter
@@ -75,7 +75,6 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 [^v1]: Tilladelsen af 24. august 2020 nævner som bilag en kopi af ansøgningen (bilag 16) og en *"afgørelse om miljøvurdering"* (bilag 31). Ingen af dem er med i vores kopi.
 [^v3]: Tilladelsen gælder en ca. 185 m lang støjvold nordøst for Bering-Beder Vejen og syd for Ingerslevvej på matr. 15h og 16k, Ingerslev By. Rambøll søgte den 10. marts 2021. Tilladelsen ligger i Plandata.dk. V3 er den vestlige spids af to sammenhængende volde ved Tranbjerg, hvor den anden er S4. S4 ligger også på matr. 16k.
 [^s2]: Tilladelsen gælder hele S2. Ansøgningen placerer hele volden, ca. 5.350 m², på én matrikel. Tilladelsens sætning *"Støjvoldens samlede areal er ca. 5.350 m2, ca. 1.200 m2."* er ufuldstændig. Tallet 1.200 m² går igen i tilladelsen til S1 på samme ejendom, Beringvej 30, matr. 10p (sag 201901864). Ansøgningerne for S1 og S2 angiver matr. 10q, tilladelserne matr. 10p.
-[^s5]: Ansøgningen og begge tilladelser angiver et samlet areal på ca. 13.400 m², heraf ca. 11.600 m² på matr. 1b, Tingskoven, og ca. 1.300 m² på matr. 16i, Ingerslev By. Det giver 12.900 m². Ingen af dem oplyser, hvor de sidste ca. 500 m² ligger. Volden *"bygges sammen med den eksisterende støjvold på Landevejen"*.
 [^fredskov]: Ansøgningen for S4 oplyser, at ca. 3.350 m² af volden ligger i fredskov, og at *"Der er givet særskilt dispensation fra skovlovens § 6 til dette stykke af støjvolden"*. Har kommunen ikke dispensationen, beder vi om oplysning om, hvilken myndighed der har givet den.
 [^v7]: Rambølls notat af 29. april 2021 oplyser, at der er søgt landzonetilladelse på matr. 17f og 6e, Testrup By, Mårslet. Tilladelsen er kommunens fil `18-06-2021-tk-opfoerelse-af-stoejvold-langs-beder-bering-vej-paa-obstrupvej-63-8320-maarslet.pdf`, tidligere på sensustest.aarhus.dk.
 [anmodning]: {{ site.url }}/2026/11/03/aktindsigt-stoejvolde-og-vejbelaegning.html#anmodning-voldene
