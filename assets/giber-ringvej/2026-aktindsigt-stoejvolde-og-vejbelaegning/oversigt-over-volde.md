@@ -60,12 +60,11 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 **Opfølgning på anmodningen af 3. november, punkt 1–3**
 
 1. Alle dokumenter med rødt, orange eller gråt mærke, dvs. ansøgningen og bilagene til landzonetilladelsen for Testrup Højskole, screeningsafgørelserne og ansøgningen for S9. Findes et dokument ikke, beder vi om oplysning om det.
-2. *»Bilag 1 – Oversigtskort over faste anlæg«*, som ansøgningerne for S1–S7 henviser til.
 
 **Ny anmodning**
 
-3. Alle dokumenter med blåt mærke, herunder fredskovsdispensationen for S4. Findes et dokument ikke, beder vi om oplysning om det.
-4. Det eksisterende kort eller den eksisterende opgørelse, der viser, hvilke af de 19 markeringer der indgår i Rambølls 16 volde. Findes der ikke et sådant dokument, beder vi om oplysning om det. [Rambølls overslag, s. 3][overslag]
+2. Alle dokumenter med blåt mærke, herunder fredskovsdispensationen for S4. Findes et dokument ikke, beder vi om oplysning om det.
+3. Det eksisterende kort eller den eksisterende opgørelse, der viser, hvilke af de 19 markeringer der indgår i Rambølls 16 volde. Findes der ikke et sådant dokument, beder vi om oplysning om det. [Rambølls overslag, s. 3][overslag]
 
 ## Noter
 
