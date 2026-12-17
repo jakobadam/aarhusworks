@@ -3,7 +3,7 @@ title: "Anmodning om aktindsigt: støjvolde og vejbelægning, Giber Ringvej"
 description: 'Hvad ligger der bag støjvoldene og støjberegningerne, og hvilken vejbelægning blev der lagt? Aktindsigt til Aarhus Kommune.'
 ---
 
-> Kommunen har sendt et delsvar på punkt 1–3 med syv ansøgninger om landzonetilladelse. Se [det foreløbige svar](#foreloebigt-svar) og [oversigten over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.md %}). Kommunen forventer, at behandlingen løber ind i 2027. Fristen efter miljøoplysningsloven er den 3. januar 2027. Se [rykker og kvittering](#rykker-og-kvittering).
+> Kommunen har sendt et delsvar på punkt 1–3 om voldene. Se [oversigten over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.md %}). Kommunen forventer, at behandlingen løber ind i 2027. Fristen efter miljøoplysningsloven er den 3. januar 2027. Se [rykker og kvittering](#rykker-og-kvittering).
 >
 > Aktindsigt 1 af 3:
 >
@@ -86,42 +86,6 @@ På vegne af Giber Ringvej Gruppen
 ## Foreløbigt svar fra kommunen
 {: #foreloebigt-svar}
 
-Kommunens delsvar vedrører punkt 1–3 om voldene. Vi har modtaget syv ansøgninger om landzonetilladelse og seks links om miljøvurderingen. Kommunen oplyser, at Rambøll tegnede bakkerne ved Testrup Højskole. Vi efterspørger fortsat landzonetilladelsen med ansøgning og bilag.
+Den 11. december 2026 sendte kommunen et delsvar på punkt 1–3 om voldene: syv ansøgninger om landzonetilladelse for S1–S7 og seks links. Punkt 4–11 er ikke besvaret. [Kommunens svar]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/mail-1-volde.md %}) · [Læsenote til ansøgningerne]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/laesenote.md %})
 
-### Kommunens svar på punkt 2 om screeningsafgørelser
-
-Vi bad om screeningsafgørelserne for S1–S9, bakkerne ved Testrup Højskole og de øvrige volde i Rambølls notat af 9. maj 2023. I anmodningen oplyste vi, at vi allerede havde afgørelserne for Kølsmosevej og øst for Nymarksvej. Kommunens svar på dette punkt bestod af seks links:
-
-1. [Screeningsafgørelse af 27. april 2020 om udsætning af overskudsjord i to områder](https://aarhus.dk/media/wv3hdjqr/afg-ikke-vvm-pligt-jordudsaetning-ifm-bering-beder-vejen-samlet.pdf?format=noformat)
-2. [Kommuneplan 2017 – retningslinje for Bering-Bedervejen](https://aarhus.dk/media/vypnqlv2/08beringbedervejen_retningslinje_kp2017.pdf)
-3. [Sammenfattende redegørelse for kommuneplantillæg nr. 43](https://aarhus.dk/media/ijnbwbhp/sammenfattende-redegoerelse_beringbeder.pdf)
-4. [VVM-redegørelse for Bering-Beder Vejen](https://aarhus.dk/media/41qmamcj/vvm-redegoerelse_beringbeder.pdf)
-5. [Kortbilag til VVM-redegørelsen](https://aarhus.dk/media/nudbdd1f/kortbilag_beringbeder.pdf)
-6. [VVM-tilladelse af 12. oktober 2018 til Bering-Beder Vejen](https://aarhus.dk/media/5hldl2ld/vvm-tilladelse-bering-beder-vejen.pdf)
-
-**Hvad dokumenterne viser.** I de seks dokumenter har vi fundet én formel screeningsafgørelse om et konkret jordprojekt. Den 27. april 2020 afgjorde kommunen efter miljøvurderingslovens § 21, at udsætning af overskudsjord i to områder kunne gennemføres uden miljøkonsekvensrapport (sag 20/007440). Screeningsnotatet ligger i samme PDF på side 5–11. På side 7 placeres område 1 mellem Oddervej og letbanen. Kortet på side 26 viser samme smalle placering syd for ringvejen som S0282. Område 2 ligger på matr. 1ad, Vilhelmsborg Hgd., Mårslet. [Afgørelsen, s. 1](https://aarhus.dk/media/wv3hdjqr/afg-ikke-vvm-pligt-jordudsaetning-ifm-bering-beder-vejen-samlet.pdf?format=noformat#page=1) · [Screeningsnotatet, s. 7](https://aarhus.dk/media/wv3hdjqr/afg-ikke-vvm-pligt-jordudsaetning-ifm-bering-beder-vejen-samlet.pdf?format=noformat#page=7) · [Kort over de to områder, s. 26](https://aarhus.dk/media/wv3hdjqr/afg-ikke-vvm-pligt-jordudsaetning-ifm-bering-beder-vejen-samlet.pdf?format=noformat#page=26)
-
-VVM-redegørelsen omtaler på side 20 en **afgørelse fra 2008 om VVM-pligt for hele vejen**. På side 278 bruges ordet *screenet* om alternative linjeføringer foreslået under høringen. For voldene ved Tranbjerg beskriver den sammenfattende redegørelse støjberegninger og afskærmning. VVM-tilladelsen af 2018 fastsætter vilkår for vejen. Vi har ikke fundet særskilte screeningsafgørelser for S1–S8, Beder Landevej 210 eller bakkerne ved Testrup Højskole i de seks dokumenter. [VVM-redegørelsen, s. 20](/assets/giber-ringvej/2013-vvm.pdf#page=20) · [Alternativerne, s. 278](/assets/giber-ringvej/2013-vvm.pdf#page=278) · [Sammenfattende redegørelse, s. 5–6](https://aarhus.dk/media/ijnbwbhp/sammenfattende-redegoerelse_beringbeder.pdf#page=5) · [VVM-tilladelsen, s. 3](https://aarhus.dk/media/5hldl2ld/vvm-tilladelse-bering-beder-vejen.pdf#page=3)
-
-**Et yderligere dokument i vores arkiv.** Kommunens notat af 23. juli 2019 står uden for de seks links. Kommunen vurderede, at ændringerne af vejprojektet ikke krævede en ny screening. På side 3 står der, at de to volde ved Torshøjvej var nye i forhold til det oprindelige projektforslag. Notatet henviser ikke til en tidligere screeningsafgørelse for voldene. Figuren viser S1 langs Torshøjvej og S2 ved krydset med Hovedvejen. De to placeringer svarer til [figur 1 i landzoneansøgningerne][s1-figur]. Side 12 beskriver en flytning af vejen, som gav mulighed for en vold mellem Oddervej og Beder Landevej. Det er volden ved Tofteparken, Beder Landevej 210 (S9). Kommunen oplyste i januar 2019 fællesrådene, at vejen blev flyttet mod syd ved Toftegårdsparken for at få plads til en støjvold. [Referat, s. 2](/assets/giber-ringvej/aktindsigt-20-mio/Referat%20m%C3%B8de%20med%20f%C3%A6llesr%C3%A5d%2024-01-2019.pdf#page=2) I materialet til projektgodkendelsen står der, at de beskrevne tilpasninger indgår i den samlede godkendelse. Notatet dokumenterer kommunens vurdering af, om ændringerne udløste fornyet screening. [Projektgodkendelsen, s. 3](/assets/giber-ringvej/2019-08-06-projektgodkendelse.pdf#page=3) · [Miljøvurderingsloven i 2019, bilag 2, pkt. 13 a, og § 21](https://www.retsinformation.dk/eli/lta/2018/1225). [Kommunens vurdering, s. 1](/assets/giber-ringvej/2019-vvm-tilpasninger.pdf#page=1) · [Torshøjvej, s. 3](/assets/giber-ringvej/2019-vvm-tilpasninger.pdf#page=3) · [Beder Landevej, s. 12](/assets/giber-ringvej/2019-vvm-tilpasninger.pdf#page=12)
-
-### Dokumenter for de enkelte placeringer
-
-Tabellerne over, hvilke dokumenter vi har og mangler for hver af de 19 placeringer på Rambølls kort S0282, står nu i en [særskilt oversigt over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.md %}). S1–S9 følger Rambølls oversigtsplan S0053, og V1–V10 er vores nummerering af de øvrige placeringer fra vest mod øst. Oversigten afløser den tabel, der tidligere stod her.
-
-### S1 og S2
-
-På side 2 i begge ansøgninger viser Figur 1 den lange vold langs Torshøjvej og den korte ved Hovedvejen. Begge ansøgninger er dateret 1. maj 2019 og angiver matr. 10q, Bering By, Kolt. Kommunens afgørelse i sag 201901862 nævner på side 1 udtrykkeligt S1 på matr. 4b, Kolt By, Kolt. Det fælles kort lader derfor spørgsmålet om en fælles afgørelse for de to volde på 10q stå åbent. [Figur 1 i S1-ansøgningen][s1-figur] · [Figur 1 i S2-ansøgningen][s2-figur] · [Afgørelsen for S1, s. 1][s1-afgoerelse]
-
-Figurteksten og afsnittet om ekspropriation omtaler et regnvandsbassin i alle syv ansøgninger. Ordlyden tyder på en skabelonfejl. [Læsenote til ansøgningerne S1–S7]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/laesenote.md %})
-
-### Bilag 1
-
-Vi lægger til grund, at *»Bilag 1 – Oversigtskort over faste anlæg«* i ansøgningerne for S1–S7 er tegning S0053 fra S8-sagen. Kortet viser S1–S8 og, uden navn, S9. Hvis en af ansøgningerne havde et andet kort eller en anden version som bilag, beder vi om en kopi. [Tegning S0053, s. 8][s0053]
-
-**Ansøgningerne for S1, S4 og S5.** De tre tilladelser opfører hver en ansøgning fra Rambøll som bilag på side 3. Vi beder om de ansøgninger med bilag eller om bekræftelse på, at de er identiske med de udleverede.
-
-[s0053]: /assets/giber-ringvej/2019-05-27-landzonetilladelse-stoejvold-nymarksvej.pdf#page=8
-[s1-figur]: /assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ansøgning_Landzonetilladelse_Bering-Beder_Støjvolde_S1-3.pdf#page=2
-[s2-figur]: /assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ansøgning_Landzonetilladelse_Bering-Beder_Støjvolde_S2.pdf#page=2
-[s1-afgoerelse]: /assets/giber-ringvej/aktindsigt-20-mio/LANDZONETILLADELSE%20-%20201901862%20-%20St%C3%B8jvold%20-%20Torsh%C3%B8jv%C3%A6nget%20190,%208361%20Hasselager.PDF#page=1
+Hvilke dokumenter vi har for hver af voldene, og hvad kommunen stadig mangler at udlevere, står i [oversigten over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.md %}).
