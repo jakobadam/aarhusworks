@@ -16,6 +16,8 @@ Opgjort efter kommunens delsvar af 11. december 2026 på [vores anmodning af 3. 
 | <span class="st st-uafklaret">Uafklaret</span> | Vi ved ikke, om dokumentet findes. | Udlevere dokumentet eller oplyse, at det ikke findes |
 | <span class="st st-ny st-mangler">Blå</span> | Samme betydning, men dokumentet var ikke med i anmodningen af 3. november. | Behandle det som en ny anmodning |
 
+Rambøll skriver i sit notat af 9. maj 2023: *"I forbindelse med etablering af en støjvold skal der udarbejdes en VVM-screening, og der skal søges en landzonetilladelse. Dette er udført for de støjvolde, som er etableret i forbindelse med projektet"*. Vi har kun fundet screeningsafgørelser for fire af de 19 placeringer. [Rambølls notat, s. 4][ramboell-s4]
+
 ## S1–S9
 
 Kort: [Rambølls oversigtsplan S0053, 2. maj 2019][s0053]. S9 er indtegnet uden navn.
@@ -65,7 +67,6 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 
 {: start="2"}
 2. Alle dokumenter med blåt mærke, herunder fredskovsdispensationen for S4. Findes et dokument ikke, beder vi om oplysning om det.
-3. Det eksisterende kort eller den eksisterende opgørelse, der viser, hvilke af de 19 markeringer der indgår i Rambølls 16 volde. Findes der ikke et sådant dokument, beder vi om oplysning om det. [Rambølls overslag, s. 3][overslag]
 
 ## Noter
 
@@ -83,7 +84,6 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 [s0053]: {{ site.url }}/assets/giber-ringvej/2019-05-27-landzonetilladelse-stoejvold-nymarksvej.pdf#page=8
 [tilpas-torshoej]: {{ site.url }}/assets/giber-ringvej/2019-vvm-tilpasninger.pdf#page=3
 [tilpas-beder]: {{ site.url }}/assets/giber-ringvej/2019-vvm-tilpasninger.pdf#page=12
-[overslag]: {{ site.url }}/assets/giber-ringvej/2023-08-Ramboll-redegoerelse.pdf#page=3
 [s8-ans]: {{ site.url }}/assets/giber-ringvej/2019-05-27-landzonetilladelse-stoejvold-nymarksvej.pdf#page=5
 [koels-afg]: {{ site.url }}/assets/giber-ringvej/2022-01-26-screeningafgoerelse-jordvold-koelsmosevej.pdf#page=1
 [koels-till]: {{ site.url }}/assets/giber-ringvej/2022-landzonetilladelse-deponivold.pdf#page=1
@@ -123,3 +123,4 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 [lzv3]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V3-landzonetilladelse-2021-04-23-202101258-ingerslevvej-1-og-5-15h-16k.pdf
 [lzv45]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V4-V5-landzonetilladelse-2021-03-23-202002789-tingskovvej-12-testrup-hoejskole-bakker.pdf
 [lzv9]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V9-landzonetilladelse-2022-09-21-S2022-424734-enkegaardslunden-12-22b.pdf
+[ramboell-s4]: {{ site.url }}/assets/giber-ringvej/2023-08-Ramboll-redegoerelse.pdf#page=4
