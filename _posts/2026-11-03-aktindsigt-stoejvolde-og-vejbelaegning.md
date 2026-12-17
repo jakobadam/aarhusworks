@@ -86,6 +86,6 @@ På vegne af Giber Ringvej Gruppen
 ## Foreløbigt svar fra kommunen
 {: #foreloebigt-svar}
 
-Den 11. december 2026 sendte kommunen et delsvar på punkt 1–3 om voldene: syv ansøgninger om landzonetilladelse for S1–S7 og seks links. Punkt 4–11 er ikke besvaret. [Kommunens svar]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/mail-1-volde.md %}) · [Læsenote til ansøgningerne]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/laesenote.md %})
+Den 11. december 2026 sendte kommunen et delsvar på punkt 1–3 om voldene: syv ansøgninger om landzonetilladelse for S1–S7 og seks links. Punkt 4–11 er ikke besvaret. [Kommunens svar]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/mail-1-volde.md %})
 
 Hvilke dokumenter vi har for hver af voldene, og hvad kommunen stadig mangler at udlevere, står i [oversigten over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.md %}).
