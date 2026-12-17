@@ -63,6 +63,7 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 
 **Ny anmodning**
 
+{: start="2"}
 2. Alle dokumenter med blåt mærke, herunder fredskovsdispensationen for S4. Findes et dokument ikke, beder vi om oplysning om det.
 3. Det eksisterende kort eller den eksisterende opgørelse, der viser, hvilke af de 19 markeringer der indgår i Rambølls 16 volde. Findes der ikke et sådant dokument, beder vi om oplysning om det. [Rambølls overslag, s. 3][overslag]
 
