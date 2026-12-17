@@ -1,0 +1,84 @@
+/* Oversigten over voldene (assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/
+   oversigt-over-volde.md), indlæst via front matter css: — kun på den side.
+   Statusmærker: en lille prik og en kort etiket. Teksten står også uden farve,
+   så mærkerne kan læses, når siden kopieres ind i en mail. */
+
+:root {
+  --st-red: #b3261e;
+  --st-amber: #b06000;
+  --st-grey: #7a7a7a;
+  --st-green: #4a7c59;
+  --st-blue: #2f5fa8;
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --st-red: #ff7a70; --st-amber: #f0a650; --st-grey: #a0a0a0; --st-green: #7fbf8f; --st-blue: #7fa8e8;
+  }
+}
+@media screen {
+  :root[data-theme="dark"] {
+    --st-red: #ff7a70; --st-amber: #f0a650; --st-grey: #a0a0a0; --st-green: #7fbf8f; --st-blue: #7fa8e8;
+  }
+}
+
+/* Todoist-agtige cirkler: en åben ring i statusfarven med en svag tone
+   indeni for det, kommunen mangler at gøre; en fyldt grøn cirkel med flueben
+   for det, vi har. Etiketten står i almindelig tekstfarve. */
+.st {
+  --c: var(--st-grey);
+  font-family: Inter, "Inter Fallback", -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 0.85em;
+  white-space: nowrap;
+  color: inherit;
+}
+.st::before {
+  content: "";
+  display: inline-block;
+  box-sizing: border-box;
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.45em;
+  border-radius: 50%;
+  vertical-align: -0.18em;
+  border: 2px solid var(--c);
+  background: color-mix(in srgb, var(--c) 16%, transparent);
+}
+
+.st-mangler   { --c: var(--st-red); }
+.st-omtalt    { --c: var(--st-amber); }
+.st-uafklaret { --c: var(--st-grey); }
+.st-uafklaret::before { background: transparent; }
+
+/* Nye ønsker, der ikke var med i anmodningen af 3. november: samme form,
+   men blå, så de kan skelnes fra opfølgningen. */
+.st-ny { --c: var(--st-blue); }
+
+/* Det, vi har: kun cirklen, fyldt, med flueben. Selve tegnet ✓ i HTML'en
+   skjules visuelt, men står der stadig, når siden kopieres. */
+.st-har {
+  --c: var(--st-green);
+  position: relative;
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.35em;
+  vertical-align: -0.18em;
+  overflow: hidden;
+  color: transparent;
+}
+.st-har::before {
+  content: "✓";
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--c);
+  color: #fff;
+  font-size: 0.72em;
+  font-weight: 700;
+  line-height: 1.46em;
+  text-align: center;
+}
