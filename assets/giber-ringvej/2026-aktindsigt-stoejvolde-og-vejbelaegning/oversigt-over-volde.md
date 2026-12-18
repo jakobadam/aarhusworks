@@ -70,14 +70,14 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 
 ## Noter
 
-[^v2]: Tilladelsen af 27. januar 2022 lister ansøgningsmaterialet: `06Ansøgning_Landzonetilladelse_Bering-Beder_Jordvold_08112021.docx` (modtaget 9. november 2021), plantegningerne `E-9805-S0236_C` og `E-9805-S0242_A`, tværsnittene `E-9805-S0237_A` og `E-9805-S0238_A`, Rambølls notat om landskabelig vurdering og Jordgruppens udtalelse. Ifølge tilladelsen er beskrivelse og tegninger vedlagt afgørelsen, men de er ikke med i vores kopi.
-[^2024]: Vi bad om landzonetilladelserne for jordvoldene ved Mustrupvej 33 og på matr. 43, Malling By, i januar 2024. Kommunen fandt kun to sager om regnvandsbassiner. [Kommunens svar af 16. januar 2024, sag S2024-1983][bassinsager]
-[^testrup]: Tilladelsen af 23. marts 2021 gælder bakkerne ved Testrup Højskole og dermed begge placeringer. Den er sendt til højskolen og ligger i Plandata.dk. Højskolen søgte den 17. juni 2020. Ansøgningen og bilagene mangler. I delsvaret skrev kommunen, at *"VVM myndigheden må have den"*. Svaret omtaler *"myndigheden"* som en anden part og ser ud til at være en kommentar fra rådgiver eller bygherre. Vi beder kommunen finde ansøgningen i sit eget sagssystem.
-[^v1]: Tilladelsen af 24. august 2020 nævner som bilag en kopi af ansøgningen (bilag 16) og en *"afgørelse om miljøvurdering"* (bilag 31). Ingen af dem er med i vores kopi.
-[^v3]: Tilladelsen gælder en ca. 185 m lang støjvold nordøst for Bering-Beder Vejen og syd for Ingerslevvej på matr. 15h og 16k, Ingerslev By. Rambøll søgte den 10. marts 2021. Tilladelsen ligger i Plandata.dk. V3 er den vestlige spids af to sammenhængende volde ved Tranbjerg, hvor den anden er S4. S4 ligger også på matr. 16k.
-[^s2]: Tilladelsen gælder hele S2. Ansøgningen placerer hele volden, ca. 5.350 m², på én matrikel. Tilladelsens sætning *"Støjvoldens samlede areal er ca. 5.350 m2, ca. 1.200 m2."* er ufuldstændig. Tallet 1.200 m² går igen i tilladelsen til S1 på samme ejendom, Beringvej 30, matr. 10p (sag 201901864). Ansøgningerne for S1 og S2 angiver matr. 10q, tilladelserne matr. 10p.
-[^fredskov]: Ansøgningen for S4 oplyser, at ca. 3.350 m² af volden ligger i fredskov, og at *"Der er givet særskilt dispensation fra skovlovens § 6 til dette stykke af støjvolden"*. Har kommunen ikke dispensationen, beder vi om oplysning om, hvilken myndighed der har givet den.
-[^v7]: Rambølls notat af 29. april 2021 oplyser, at der er søgt landzonetilladelse på matr. 17f og 6e, Testrup By, Mårslet. Tilladelsen er kommunens fil `18-06-2021-tk-opfoerelse-af-stoejvold-langs-beder-bering-vej-paa-obstrupvej-63-8320-maarslet.pdf`, tidligere på sensustest.aarhus.dk.
+[^v2]: Tilladelsen af 27. januar 2022 nævner ansøgningen af 8. november 2021 med tegninger og notater som vedlagt. De er ikke med i vores kopi.
+[^2024]: Vi spurgte efter de to tilladelser i januar 2024. Kommunen fandt kun sager om regnvandsbassiner. [Svaret af 16. januar 2024][bassinsager]
+[^testrup]: Én tilladelse dækker begge bakker. Højskolen søgte den 17. juni 2020. Delsvarets henvisning til *"VVM myndigheden"* ser ud til at være en kommentar fra rådgiver eller bygherre. Ansøgningen bør ligge i kommunens eget sagssystem.
+[^v1]: Tilladelsen nævner ansøgningen og en *"afgørelse om miljøvurdering"* som bilag. De er ikke med i vores kopi.
+[^v3]: V3 er den vestlige spids af volden ved Tranbjerg, i forlængelse af S4.
+[^s2]: Tilladelsen dækker hele S2. Tallet 1.200 m² i tilladelsen er en fejl, kopieret fra tilladelsen til S1 på samme ejendom.
+[^fredskov]: Ansøgningen oplyser, at der er givet dispensation fra skovloven. Har kommunen den ikke, beder vi om at få oplyst, hvem der gav den.
+[^v7]: Tilladelsen af 18. juni 2021 lå tidligere på sensustest.aarhus.dk, men linket virker ikke længere.
 [anmodning]: {{ site.url }}/2026/11/03/aktindsigt-stoejvolde-og-vejbelaegning.html#anmodning-voldene
 [tilpas-vurdering]: {{ site.url }}/assets/giber-ringvej/2019-vvm-tilpasninger.pdf#page=1
 [s0282]: {{ site.url }}/assets/mtm-modsvar/2023-08-MTM-kort-giber-ringvej.pdf
