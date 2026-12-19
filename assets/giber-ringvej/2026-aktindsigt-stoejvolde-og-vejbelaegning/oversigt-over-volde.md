@@ -32,7 +32,7 @@ Kort: [Rambølls oversigtsplan S0053, 2. maj 2019][s0053]. S9 er indtegnet uden 
 | **S6** · Sønderbro | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s6] | <span class="st st-har">✓</span> [201901872][lz872] · [873][lz873] · [874][lz874] |
 | **S7** · Tingskovvej | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s7] | <span class="st st-har">✓</span> [201901876][lz876] · [877][lz877] |
 | **S8** · Nymarksvej 42, matr. 18b, nord for vejen | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s8-ans] | <span class="st st-har">✓</span> [201901879][lz879] · [881][lz881] |
-| **S9** · Beder Landevej 210, Tofteparken | <span class="st st-uafklaret">Uafklaret</span> · [notat 2019, s. 12][tilpas-beder] | <span class="st st-mangler">Mangler</span> · ansøgningen kom ind til kommunen 2. september 2019, jf. [tilladelsen][lz3654] | <span class="st st-har">✓</span> [201903654][lz3654] |
+| **S9** · Beder Landevej 210, Tofteparken | <span class="st st-uafklaret">Uafklaret</span> · [notat 2019, s. 12][tilpas-beder] | <span class="st st-mangler">Mangler</span> · ansøgning modtaget 2. september 2019 (bilag 4) og oversigtskort med S9 (bilag 7), jf. [bilagslisten][s9-bilag] | <span class="st st-har">✓</span> [201903654][lz3654] |
 
 De fleste tilladelser gælder den del af volden, der ligger på én matrikel, og angiver voldens samlede areal. Tilsammen dækker de voldenes arealer.
 
@@ -44,13 +44,13 @@ Kort: [Rambølls kort S0282, 15. april 2023][s0282]. De 10 arealer, der ikke er 
 
 | Vold | Screeningsafgørelse | Landzoneansøgning med bilag | Landzonetilladelse |
 |---|---|---|---|
-| **V1** · Hovedvejen 260, bassin B12 | <span class="st st-mangler">Mangler</span>[^v1] | <span class="st st-ny st-mangler">Mangler</span>[^v1] | <span class="st st-har">✓</span> [24. august 2020][lzv1] |
+| **V1** · Hovedvejen 260, bassin B12 | <span class="st st-mangler">Mangler</span> · bilag 31[^v1] | <span class="st st-ny st-mangler">Mangler</span>[^v1] | <span class="st st-har">✓</span> [24. august 2020][lzv1] |
 | **V2** · Kølsmosevej, syd · Ingerslevvej 72 | <span class="st st-har">✓</span> [26. januar 2022][koels-afg] | <span class="st st-ny st-omtalt">Omtalt</span> · [8. november 2021][koels-till][^v2] | <span class="st st-har">✓</span> [27. januar 2022][koels-till] |
 | **V3** · Ingerslevvej, vestlig spids i forlængelse af S4 | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-ny st-mangler">Mangler</span> · søgt 10. marts 2021 | <span class="st st-har">✓</span> [202101258][lzv3][^v3] |
 | **V4** · Testrup Højskole, øst | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-mangler">Mangler</span> · søgt 17. juni 2020 | <span class="st st-har">✓</span> [202002789][lzv45][^testrup] |
 | **V5** · Testrup Højskole, vest | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-mangler">Mangler</span> · søgt 17. juni 2020 | <span class="st st-har">✓</span> [202002789][lzv45][^testrup] |
 | **V6** · Mustrupvej 33 | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span>[^2024] |
-| **V7** · Obstrupvej 63 | <span class="st st-har">✓</span> [15. juni 2021][obstrup] | <span class="st st-ny st-omtalt">Omtalt</span> · [Rambølls notat 29. april 2021, s. 21][obstrup-ans] | <span class="st st-ny st-omtalt">Omtalt</span> · 18. juni 2021[^v7] |
+| **V7** · Obstrupvej 63 | <span class="st st-har">✓</span> [15. juni 2021][obstrup] | <span class="st st-ny st-omtalt">Omtalt</span> · [Rambølls notat 29. april 2021, s. 21][obstrup-ans] | <span class="st st-ny st-omtalt">Omtalt</span> · tidligere link[^v7] |
 | **V8** · Nymarksvej 145, vest for Oddervej | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span> |
 | **V9** · Enkegårdslunden, øst for Nymarksvej | <span class="st st-har">✓</span> [14. september 2022][nymarks-afg] | <span class="st st-har">✓</span> [Ansøgning][nymarks-ans] | <span class="st st-har">✓</span> [S2022-424734][lzv9] |
 | **V10** · Beder, mellem Oddervej og letbanen | <span class="st st-har">✓</span> [27. april 2020, område 1][beder-afg] · [kort][beder-kort] | <span class="st st-ny st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span>[^2024] |
@@ -61,7 +61,7 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 
 **Opfølgning på anmodningen af 3. november, punkt 1–3**
 
-1. Alle dokumenter med rødt, orange eller gråt mærke, dvs. ansøgningen og bilagene til landzonetilladelsen for Testrup Højskole, screeningsafgørelserne og ansøgningen for S9. Findes et dokument ikke, beder vi om oplysning om det.
+1. Alle dokumenter med rødt, orange eller gråt mærke, dvs. ansøgningen og bilagene til landzonetilladelsen for Testrup Højskole, screeningsafgørelserne, herunder bilag 31 for V1, og bilag 4 og 7 for S9. Findes et dokument ikke, beder vi om oplysning om det.
 
 **Ny anmodning**
 
@@ -72,12 +72,12 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 
 [^v2]: Tilladelsen af 27. januar 2022 nævner ansøgningen af 8. november 2021 med tegninger og notater som vedlagt. De er ikke med i vores kopi.
 [^2024]: Vi spurgte efter de to tilladelser i januar 2024. Kommunen fandt kun sager om regnvandsbassiner. [Svaret af 16. januar 2024][bassinsager]
-[^testrup]: Én tilladelse dækker begge bakker. Højskolen søgte den 17. juni 2020. Delsvarets henvisning til *"VVM myndigheden"* ser ud til at være en kommentar fra rådgiver eller bygherre. Ansøgningen bør ligge i kommunens eget sagssystem.
-[^v1]: Tilladelsen nævner ansøgningen og en *"afgørelse om miljøvurdering"* som bilag. De er ikke med i vores kopi.
+[^testrup]: Begge bakker er omfattet af samme tilladelse. Brevet til højskolen er dateret 23. marts 2021. Kommunens [tidligere link][svar-2023] angav 24. marts i filnavnet. Højskolen søgte den 17. juni 2020.
+[^v1]: Tilladelsen til bassin og støjvold opfører ansøgningen som bilag 16 og en *"afgørelse om miljøvurdering"* som bilag 31. Begge mangler i vores kopi.
 [^v3]: V3 er den vestlige spids af volden ved Tranbjerg, i forlængelse af S4.
-[^s2]: Tilladelsen dækker hele S2. Tallet 1.200 m² i tilladelsen er en fejl, kopieret fra tilladelsen til S1 på samme ejendom.
+[^s2]: Ansøgningerne for S1 og S2 angiver matr. 10q. Tilladelserne på Beringvej 30 angiver 10p. For S2 angiver ansøgningen ca. 5.350 m². Tilladelsen nævner både ca. 5.350 og ca. 1.200 m² uden at forklare det sidste tal.
 [^fredskov]: Ansøgningen oplyser, at der er givet dispensation fra skovloven. Har kommunen den ikke, beder vi om at få oplyst, hvem der gav den.
-[^v7]: Tilladelsen af 18. juni 2021 lå tidligere på sensustest.aarhus.dk, men linket virker ikke længere.
+[^v7]: Gruppens [høringssvar fra 2024][hoeringssvar] henviser til en kommunal PDF om opførelse af støjvolden på Obstrupvej 63. Datoen 18. juni 2021 fremgår af filnavnet. Vi har ikke selve tilladelsen.
 [anmodning]: {{ site.url }}/2026/11/03/aktindsigt-stoejvolde-og-vejbelaegning.html#anmodning-voldene
 [tilpas-vurdering]: {{ site.url }}/assets/giber-ringvej/2019-vvm-tilpasninger.pdf#page=1
 [s0282]: {{ site.url }}/assets/mtm-modsvar/2023-08-MTM-kort-giber-ringvej.pdf
@@ -124,3 +124,6 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 [lzv45]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V4-V5-landzonetilladelse-2021-03-23-202002789-tingskovvej-12-testrup-hoejskole-bakker.pdf
 [lzv9]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V9-landzonetilladelse-2022-09-21-S2022-424734-enkegaardslunden-12-22b.pdf
 [ramboell-s4]: {{ site.url }}/assets/giber-ringvej/2023-08-Ramboll-redegoerelse.pdf#page=4
+[s9-bilag]: {{ site.url }}/assets/giber-ringvej/stoejvolde/S9-landzonetilladelse-2019-11-06-201903654-beder-landevej-210-2a-beder-by.pdf#page=2
+[svar-2023]: {{ site.url }}/assets/giber-ringvej/2023-11-22-mtm-svar-pulje-og-kommunalfuldmagt.pdf#page=3
+[hoeringssvar]: {{ site.url }}{% post_url 2024-05-09-stoejhandlingsplan-hoeringssvar-2 %}#estimeret-over-estimat
