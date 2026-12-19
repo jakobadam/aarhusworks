@@ -34,7 +34,7 @@ Kort: [Rambølls oversigtsplan S0053, 2. maj 2019][s0053]. S9 er indtegnet uden 
 | **S8** · Nymarksvej 42, matr. 18b, nord for vejen | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-har">✓</span> [Ansøgning][s8-ans] | <span class="st st-har">✓</span> [201901879][lz879] · [881][lz881] |
 | **S9** · Beder Landevej 210, Tofteparken | <span class="st st-uafklaret">Uafklaret</span> · [notat 2019, s. 12][tilpas-beder] | <span class="st st-mangler">Mangler</span> · ansøgning modtaget 2. september 2019 (bilag 4) og oversigtskort med S9 (bilag 7), jf. [bilagslisten][s9-bilag] | <span class="st st-har">✓</span> [201903654][lz3654] |
 
-De fleste tilladelser gælder den del af volden, der ligger på én matrikel, og angiver voldens samlede areal. Tilsammen dækker de voldenes arealer.
+Kommunen gav én tilladelse pr. matrikel. Derfor har flere volde mere end ét sagsnummer.
 
 For S1, S2 og S9 har vi kun kommunens [notat af 23. juli 2019][tilpas-vurdering]. Det konkluderer, at tilpasningerne af vejprojektet *"ikke kræver fornyet screening"* af projektet. Notatet er ikke en screeningsafgørelse for de enkelte volde. Det indeholder ingen klagevejledning.
 
