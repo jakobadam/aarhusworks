@@ -51,11 +51,11 @@ Kort: [Rambølls kort S0282, 15. april 2023][s0282]. De 10 arealer, der ikke er 
 | **V5** · Testrup Højskole, vest | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-mangler">Mangler</span> · søgt 17. juni 2020 | <span class="st st-har">✓</span> [202002789][lzv45][^testrup] |
 | **V6** · Mustrupvej 33 | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span>[^2024] |
 | **V7** · Obstrupvej 63 | <span class="st st-har">✓</span> [15. juni 2021][obstrup] | <span class="st st-ny st-omtalt">Omtalt</span> · [Rambølls notat 29. april 2021, s. 21][obstrup-ans] | <span class="st st-ny st-omtalt">Omtalt</span> · tidligere link[^v7] |
-| **V8** · Nymarksvej 145, vest for Oddervej | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span> |
-| **V9** · Enkegårdslunden, øst for Nymarksvej | <span class="st st-har">✓</span> [14. september 2022][nymarks-afg] | <span class="st st-har">✓</span> [Ansøgning][nymarks-ans] | <span class="st st-har">✓</span> [S2022-424734][lzv9] |
+| **V8** · Enkegårdslunden, øst for Nymarksvej | <span class="st st-har">✓</span> [14. september 2022][nymarks-afg] | <span class="st st-har">✓</span> [Ansøgning][nymarks-ans] | <span class="st st-har">✓</span> [S2022-424734][lzv8] |
+| **V9** · Nymarksvej 145, vest for Oddervej | <span class="st st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span> |
 | **V10** · Beder, mellem Oddervej og letbanen | <span class="st st-har">✓</span> [27. april 2020, område 1][beder-afg] · [kort][beder-kort] | <span class="st st-ny st-uafklaret">Uafklaret</span> | <span class="st st-ny st-uafklaret">Uafklaret</span>[^2024] |
 
-Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 på de berørte adresser og matrikler. For V6, V7, V8 og V10 er der ingen støjvold eller jordvold registreret. For V10 er der kun en tilladelse til et regnvandsbassin.
+Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 på de berørte adresser og matrikler. For V6, V7, V9 og V10 er der ingen støjvold eller jordvold registreret. For V10 er der kun en tilladelse til et regnvandsbassin.
 
 ## Det beder vi om
 
@@ -122,7 +122,7 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 [bassinsager]: {{ site.url }}/assets/aak-stoejhandlingsplan-2024/aktindsigt-landzonetilladelser-giber-ringvej-sagsnummer-S20241983.pdf#page=1
 [lzv3]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V3-landzonetilladelse-2021-04-23-202101258-ingerslevvej-1-og-5-15h-16k.pdf
 [lzv45]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V4-V5-landzonetilladelse-2021-03-23-202002789-tingskovvej-12-testrup-hoejskole-bakker.pdf
-[lzv9]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V9-landzonetilladelse-2022-09-21-S2022-424734-enkegaardslunden-12-22b.pdf
+[lzv8]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V8-landzonetilladelse-2022-09-21-S2022-424734-enkegaardslunden-12-22b.pdf
 [ramboell-s4]: {{ site.url }}/assets/giber-ringvej/2023-08-Ramboll-redegoerelse.pdf#page=4
 [s9-bilag]: {{ site.url }}/assets/giber-ringvej/stoejvolde/S9-landzonetilladelse-2019-11-06-201903654-beder-landevej-210-2a-beder-by.pdf#page=2
 [svar-2023]: {{ site.url }}/assets/giber-ringvej/2023-11-22-mtm-svar-pulje-og-kommunalfuldmagt.pdf#page=3
