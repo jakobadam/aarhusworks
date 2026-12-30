@@ -643,6 +643,51 @@
     "n": 0
    }
   ],
+  "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/2fd96f64abaa.webp",
+    "w": 968,
+    "h": 682,
+    "focus": 0.5,
+    "page": 1,
+    "file": "2019-landsskabstrategi.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf#page=1",
+    "quote": "Forslag til støjvold (4 m. høj, a2 vejside, a5-10 naboside)",
+    "anchor": "forslagtilstøjvold(4m.høj,avejside,a~10naboside)",
+    "key": "forslagtilstøjvold(4m.høj,avejside,a~10naboside)",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2016-06-09-mtm-tu-notat.pdf#page=6|1": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/e0cd40a40ba4.webp",
+    "w": 875,
+    "h": 163,
+    "focus": 0.403,
+    "page": 6,
+    "file": "2016-06-09-mtm-tu-notat.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2016-06-09-mtm-tu-notat.pdf#page=6",
+    "quote": "vejen syd for Mårslet er delvist nedgravet og at det reducerer støjen så væsentligt, at der ikke er behov for yderligere dæmpning",
+    "anchor": "vejensydformårsleterdelvistnedgravetogatdetreducererstøjensåvæsentligt,atderikkeerbehovforyderligeredæmpning",
+    "key": "vejensydformårsleterdelvistnedgravetogatdetreducererstøjensåvæsentligt,atderikkeerbehovforyderligeredæmpning",
+    "n": 1
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=4|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/ec12ecc42af5.webp",
+    "w": 1006,
+    "h": 78,
+    "focus": 0.412,
+    "page": 4,
+    "file": "2026-03-ramboell-kommentering-af-faktaark.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=4",
+    "quote": "der hæver skråningstoppen 1 meter",
+    "anchor": "derhæverskråningstoppen1meter",
+    "key": "derhæverskråningstoppen1meter",
+    "n": 0
+   }
+  ],
   "https://aarhusworks.com/assets/giber-ringvej/2016-udvalgs-erklaering.pdf#page=2|0": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/868e0f1f6bf0.webp",
@@ -1012,6 +1057,137 @@
     "n": 0
    }
   ],
+  "https://aarhusworks.com/assets/giber-ringvej/2020-04-01-vejdirektoratet-konsekvenser-srs-erstatning-facadeisolering.pdf#page=1|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/59d7eaf8e74a.webp",
+    "w": 1151,
+    "h": 120,
+    "focus": 0.446,
+    "page": 1,
+    "file": "2020-04-01-vejdirektoratet-konsekvenser-srs-erstatning-facadeisolering.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2020-04-01-vejdirektoratet-konsekvenser-srs-erstatning-facadeisolering.pdf#page=1",
+    "quote": "en støjdæmpende effekt på 2,4 dB i gennemsnit over belægningens levetid",
+    "anchor": "enstøjdæmpendeeffektpå2,4dbigennemsnitoverbelægningenslevetid",
+    "key": "enstøjdæmpendeeffektpå2,4dbigennemsnitoverbelægningenslevetid",
+    "n": 0
+   },
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/a8704d90f142.webp",
+    "w": 1151,
+    "h": 67,
+    "focus": 0.359,
+    "page": 1,
+    "file": "2020-04-01-vejdirektoratet-konsekvenser-srs-erstatning-facadeisolering.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2020-04-01-vejdirektoratet-konsekvenser-srs-erstatning-facadeisolering.pdf#page=1",
+    "quote": "1,3 dB i gennemsnit over belægningens levetid",
+    "anchor": "1,3dbigennemsnitoverbelægningenslevetid",
+    "key": "1,3dbigennemsnitoverbelægningenslevetid",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf#page=1|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/a7d909aad100.webp",
+    "w": 964,
+    "h": 139,
+    "focus": 0.536,
+    "page": 1,
+    "file": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf#page=1",
+    "quote": "Der er i beregninger benyttet en dLRoad = -1,0 dB.",
+    "anchor": "dereriberegningerbenyttetendlroad=1,0db.",
+    "key": "dereriberegningerbenyttetendlroad=1,0db.",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf#page=1|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/8d4989cd7199.webp",
+    "w": 1047,
+    "h": 271,
+    "focus": 0.597,
+    "page": 1,
+    "file": "2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf#page=1",
+    "quote": "KVS regnes som en SMA8 (+0,6)",
+    "anchor": "kvsregnessomensma(+0,6)",
+    "key": "kvsregnessomensma(+0,6)",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf#page=1|1": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/5a72a33350f9.webp",
+    "w": 1047,
+    "h": 86,
+    "focus": 0.226,
+    "page": 1,
+    "file": "2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf#page=1",
+    "quote": "også gælder KVS?",
+    "anchor": "ogsågælderkvs?",
+    "key": "ogsågælderkvs?",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf#page=2|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/336303990ccd.webp",
+    "w": 964,
+    "h": 154,
+    "focus": 0.486,
+    "page": 2,
+    "file": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf#page=2",
+    "quote": "retvisende ud fra de på beregningstidspunktet gældende retningslinjer",
+    "anchor": "retvisendeudfradepåberegningstidspunktetgældenderetningslinjer",
+    "key": "retvisendeudfradepåberegningstidspunktetgældenderetningslinjer",
+    "n": 0
+   },
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/b9218193e369.webp",
+    "w": 964,
+    "h": 105,
+    "focus": 0.787,
+    "page": 1,
+    "file": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf#page=1",
+    "quote": "[d]ette er ikke en fejl i beregningerne",
+    "anchor": "etteerikkeenfejliberegningerne",
+    "key": "[d]etteerikkeenfejliberegningerne",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf#page=49|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/162d9cc32f2f.webp",
+    "w": 907,
+    "h": 131,
+    "focus": 0.482,
+    "page": 49,
+    "file": "2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf#page=49",
+    "quote": "i området mellem 0,2 og 0,6",
+    "anchor": "iområdetmellem0,2og0,6",
+    "key": "iområdetmellem0,2og0,6",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf#page=48|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/0a3be8dd94f1.webp",
+    "w": 906,
+    "h": 147,
+    "focus": 0.484,
+    "page": 48,
+    "file": "2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf#page=48",
+    "quote": "nogenlunde samme effekt",
+    "anchor": "nogenlundesammeeffekt",
+    "key": "nogenlundesammeeffekt",
+    "n": 0
+   }
+  ],
   "https://aarhusworks.com/assets/giber-ringvej/2013-vvm.pdf#page=252|0": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/49a446b27d6e.webp",
@@ -1042,7 +1218,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2019-10-vejdirektoratet-tru-orientering-om-kvs-asfalt.pdf#page=1|1": [
+  "https://aarhusworks.com/assets/giber-ringvej/2019-10-vejdirektoratet-tru-orientering-om-kvs-asfalt.pdf#page=1|2": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/65f9d24217c2.webp",
     "w": 1224,
@@ -1175,7 +1351,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2019-10-vejdirektoratet-tru-orientering-om-kvs-asfalt.pdf#page=1|3": [
+  "https://aarhusworks.com/assets/giber-ringvej/2019-10-vejdirektoratet-tru-orientering-om-kvs-asfalt.pdf#page=1|4": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/8884898eccc6.webp",
     "w": 1224,
@@ -1205,7 +1381,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf#page=48|0": [
+  "https://aarhusworks.com/assets/giber-ringvej/2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf#page=48|1": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/0a3be8dd94f1.webp",
     "w": 906,
@@ -1217,7 +1393,7 @@
     "quote": "nogenlunde samme effekt",
     "anchor": "nogenlundesammeeffekt",
     "key": "nogenlundesammeeffekt",
-    "n": 0
+    "n": 1
    },
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/b26049282d72.webp",
@@ -1248,6 +1424,21 @@
     "n": 0
    }
   ],
+  "https://aarhusworks.com/assets/giber-ringvej/aktindsigt-20-mio/Projekteringsm%C3%B8de%2023-01-2019.pdf#page=6|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/0bbb891bafac.webp",
+    "w": 982,
+    "h": 122,
+    "focus": 0.399,
+    "page": 6,
+    "file": "Projekteringsmøde 23-01-2019.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/aktindsigt-20-mio/Projekteringsm%C3%B8de%2023-01-2019.pdf#page=6",
+    "quote": "En sideeffekt af denne type slidlag er, at det også har en støjreducerende effekt",
+    "anchor": "ensideeffektafdennetypeslidlager,atdetogsåharenstøjreducerendeeffekt",
+    "key": "ensideeffektafdennetypeslidlager,atdetogsåharenstøjreducerendeeffekt",
+    "n": 0
+   }
+  ],
   "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=3|12": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/fb564e44e4d8.webp",
@@ -1274,6 +1465,34 @@
     "anchor": "enlængerevarendestøjreducerendeeffekt",
     "key": "enlængerevarendestøjreducerendeeffekt",
     "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=3|13": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/fb564e44e4d8.webp",
+    "w": 1009,
+    "h": 78,
+    "focus": 0.695,
+    "page": 3,
+    "file": "2026-03-ramboell-kommentering-af-faktaark.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=3",
+    "quote": "ganske hurtigt aftagende",
+    "anchor": "ganskehurtigtaftagende",
+    "key": "ganskehurtigtaftagende",
+    "n": 1
+   },
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/b07e97d4a543.webp",
+    "w": 1009,
+    "h": 78,
+    "focus": 0.386,
+    "page": 3,
+    "file": "2026-03-ramboell-kommentering-af-faktaark.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=3",
+    "quote": "en længerevarende støjreducerende effekt",
+    "anchor": "enlængerevarendestøjreducerendeeffekt",
+    "key": "enlængerevarendestøjreducerendeeffekt",
+    "n": 1
    }
   ],
   "https://aarhusworks.com/assets/giber-ringvej/2024-09-03-GRG-spoergsmaal-til-mtm.pdf#page=4|1": [
@@ -1334,7 +1553,22 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2013-vejdirektoratet-rapport-434-haandbog-nord2000.pdf#page=13|0": [
+  "https://aarhusworks.com/assets/giber-ringvej/2024-09-03-GRG-spoergsmaal-til-mtm.pdf#page=1|2": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/ad687a03f285.webp",
+    "w": 1031,
+    "h": 129,
+    "focus": 0.515,
+    "page": 1,
+    "file": "2024-09-03-GRG-spoergsmaal-til-mtm.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2024-09-03-GRG-spoergsmaal-til-mtm.pdf#page=1",
+    "quote": "bevarer de støjreducerende egenskaber i højere grad",
+    "anchor": "bevarerdestøjreducerendeegenskaberihøjeregrad",
+    "key": "bevarerdestøjreducerendeegenskaberihøjeregrad",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2013-vejdirektoratet-rapport-434-haandbog-nord2000.pdf#page=13|1": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/64844f2af5b0.webp",
     "w": 1052,
@@ -1346,6 +1580,21 @@
     "quote": "egenskaberne midt i belægningens levetid",
     "anchor": "egenskabernemidtibelægningenslevetid",
     "key": "egenskabernemidtibelægningenslevetid",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-04-afklaringsnotat-1-vvm-giber-ringvej.pdf#page=6|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/f8d1a5e1f67e.webp",
+    "w": 959,
+    "h": 128,
+    "focus": 0.447,
+    "page": 6,
+    "file": "2026-04-afklaringsnotat-1-vvm-giber-ringvej.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-04-afklaringsnotat-1-vvm-giber-ringvej.pdf#page=6",
+    "quote": "KVS-belægningen svarer støjmæssigt til et almindeligt SMA8 slidlag",
+    "anchor": "kvsbelægningensvarerstøjmæssigttiletalmindeligtsmaslidlag",
+    "key": "kvsbelægningensvarerstøjmæssigttiletalmindeligtsmaslidlag",
     "n": 0
    }
   ],
@@ -1364,7 +1613,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/aktindsigt-20-mio/Projekteringsm%C3%B8de%2023-01-2019.pdf#page=6|0": [
+  "https://aarhusworks.com/assets/giber-ringvej/aktindsigt-20-mio/Projekteringsm%C3%B8de%2023-01-2019.pdf#page=6|1": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/710a453dc56e.webp",
     "w": 982,
@@ -1394,7 +1643,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2013-vejdirektoratet-rapport-434-haandbog-nord2000.pdf#page=13|1": [
+  "https://aarhusworks.com/assets/giber-ringvej/2013-vejdirektoratet-rapport-434-haandbog-nord2000.pdf#page=13|2": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/f6458f49ff07.webp",
     "w": 1052,
@@ -1409,7 +1658,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2024-05-03-cowi-vejdirektoratet-marselis-tunnel-stoejnotat.pdf#page=18|3": [
+  "https://aarhusworks.com/assets/giber-ringvej/2024-05-03-cowi-vejdirektoratet-marselis-tunnel-stoejnotat.pdf#page=18|4": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/45c4d858c0a2.webp",
     "w": 1051,
@@ -1424,7 +1673,7 @@
     "n": 1
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2019-10-vejdirektoratet-tru-orientering-om-kvs-asfalt.pdf#page=1|4": [
+  "https://aarhusworks.com/assets/giber-ringvej/2019-10-vejdirektoratet-tru-orientering-om-kvs-asfalt.pdf#page=1|5": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/f7f06e34f928.webp",
     "w": 1224,
@@ -1467,7 +1716,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf|0": [
+  "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf|1": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/113300048121.webp",
     "w": 1003,
@@ -1731,7 +1980,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf|1": [
+  "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf|2": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/5c8abe7eb527.webp",
     "w": 807,
@@ -1759,7 +2008,7 @@
     "n": 1
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf|2": [
+  "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf|3": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/4b0a0985213c.webp",
     "w": 929,
@@ -2128,7 +2377,7 @@
     "n": 0
    }
   ],
-  "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=4|0": [
+  "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=4|1": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/39c0d6a47223.webp",
     "w": 1006,
@@ -2413,6 +2662,21 @@
     "n": 0
    }
   ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=3|15": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/b65a743b80d5.webp",
+    "w": 1009,
+    "h": 123,
+    "focus": 0.283,
+    "page": 3,
+    "file": "2026-03-ramboell-kommentering-af-faktaark.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=3",
+    "quote": "støjreducerende egenskaber",
+    "anchor": "støjreducerendeegenskaber",
+    "key": "støjreducerendeegenskaber",
+    "n": 0
+   }
+  ],
   "https://aarhusworks.com/assets/giber-ringvej/1997-fob-150-intensiveret-proevelse-myndighedsinhabil.pdf#page=8|0": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag/1c5bed0f1744.webp",
@@ -2455,6 +2719,34 @@
     "quote": "I nærværende afgørelse, hvor bygherre er en intern afdeling i Aarhus Kommune, er myndighedsinhabiliteten håndteret ved at myndigheden og bygherren er organiseret i to sideordnede Områder i Teknik og Miljø med hver deres ledelse.",
     "anchor": "inærværendeafgørelse,hvorbygherreereninternafdelingiaarhuskommune,ermyndighedsinhabilitetenhåndteretvedatmyndighedenogbygherrenerorganiseretitosideordnedeområderiteknikogmiljømedhverderesledelse.",
     "key": "inærværendeafgørelse,hvorbygherreereninternafdelingiaarhuskommune,ermyndighedsinhabilitetenhåndteretvedatmyndighedenogbygherrenerorganiseretitosideordnedeområderiteknikogmiljømedhverderesledelse.",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2025-01-mtm-redegoerelse-2.pdf#page=1|7": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/97c8ea033b8d.webp",
+    "w": 1000,
+    "h": 106,
+    "focus": 0.295,
+    "page": 1,
+    "file": "2025-01-mtm-redegoerelse-2.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2025-01-mtm-redegoerelse-2.pdf#page=1",
+    "quote": "har dog ikke været særskilt opgjort",
+    "anchor": "hardogikkeværetsærskiltopgjort",
+    "key": "hardogikkeværetsærskiltopgjort",
+    "n": 0
+   },
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/98aed73fdd9a.webp",
+    "w": 1000,
+    "h": 91,
+    "focus": 0.438,
+    "page": 1,
+    "file": "2025-01-mtm-redegoerelse-2.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2025-01-mtm-redegoerelse-2.pdf#page=1",
+    "quote": "alene et udtryk for et estimat",
+    "anchor": "aleneetudtrykforetestimat",
+    "key": "aleneetudtrykforetestimat",
     "n": 0
    }
   ],
@@ -2832,6 +3124,36 @@
     "key": "vejledningomhåndhævelseafmiljøbeskyttelsesloven",
     "n": 0
    }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/11b693ffc5ad.webp",
+    "w": 964,
+    "h": 125,
+    "focus": 0.292,
+    "page": 1,
+    "file": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf#page=1",
+    "quote": "Giber Ringvej – trafikstøj",
+    "anchor": "giberringvejtrafikstøj",
+    "key": "giberringvejtrafikstøj",
+    "n": 0
+   }
+  ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag/066f5c7f0c52.webp",
+    "w": 1047,
+    "h": 116,
+    "focus": 0.325,
+    "page": 1,
+    "file": "2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf#page=1",
+    "quote": "FW: Giber Ringvej; Notat, kontrol, støjmåling",
+    "anchor": "fw:giberringvej;notat,kontrol,støjmåling",
+    "key": "fw:giberringvej;notat,kontrol,støjmåling",
+    "n": 0
+   }
   ]
  },
  "quotes": [
@@ -3092,6 +3414,38 @@
    ]
   },
   {
+   "key": "støjdæmpningiformafanlæg2skråning",
+   "n": 0,
+   "cards": [
+    {
+     "src": "/assets/evidence/anmodning-om-tilsynssag/a18cd1492e45.webp",
+     "w": 986,
+     "h": 662,
+     "focus": 0.5,
+     "page": 1,
+     "file": "2019-landsskabstrategi.pdf",
+     "pdf": "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf#page=1",
+     "quote": "Støjdæmpning i form af anlæg 2-skråning"
+    }
+   ]
+  },
+  {
+   "key": "byområdeterikkebelastetafstøj",
+   "n": 0,
+   "cards": [
+    {
+     "src": "/assets/evidence/anmodning-om-tilsynssag/ba3c54560eb9.webp",
+     "w": 921,
+     "h": 663,
+     "focus": 0.5,
+     "page": 1,
+     "file": "2019-landsskabstrategi.pdf",
+     "pdf": "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf#page=1",
+     "quote": "Byområdet er ikke belastet af støj"
+    }
+   ]
+  },
+  {
    "key": "tilskudtilstøjdæmpningaffacaderpåboligerbelastetmedmereend58db",
    "n": 0,
    "cards": [
@@ -3184,6 +3538,22 @@
      "file": "2026-03-ramboell-kommentering-af-faktaark.pdf",
      "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-03-ramboell-kommentering-af-faktaark.pdf#page=3",
      "quote": "til foranstaltninger der generelt sænker støjbelastningen i de nævnte områder, uden at angive en specifik værdi for det ønskede niveau"
+    }
+   ]
+  },
+  {
+   "key": "underestimeretrafikstøjniveauetmedknap1dblden",
+   "n": 0,
+   "cards": [
+    {
+     "src": "/assets/evidence/anmodning-om-tilsynssag/3bcaac11da01.webp",
+     "w": 964,
+     "h": 110,
+     "focus": 0.495,
+     "page": 2,
+     "file": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf",
+     "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf#page=2",
+     "quote": "underestimere trafikstøjniveauet med knap 1 dB Lden"
     }
    ]
   },
@@ -3312,6 +3682,22 @@
      "file": "2020-06-22-tru-orientering-srs-nedjustering.pdf",
      "pdf": "https://aarhusworks.com/assets/giber-ringvej/2020-06-22-tru-orientering-srs-nedjustering.pdf#page=1",
      "quote": "en ændring i forudsætningen for støjudsendelsen på 1,1 dB"
+    }
+   ]
+  },
+  {
+   "key": "tildetailogudbudsfasen",
+   "n": 0,
+   "cards": [
+    {
+     "src": "/assets/evidence/anmodning-om-tilsynssag/9a4d9433373b.webp",
+     "w": 982,
+     "h": 92,
+     "focus": 0.264,
+     "page": 6,
+     "file": "Projekteringsmøde 23-01-2019.pdf",
+     "pdf": "https://aarhusworks.com/assets/giber-ringvej/aktindsigt-20-mio/Projekteringsm%C3%B8de%2023-01-2019.pdf#page=6",
+     "quote": "til detail- og udbudsfasen"
     }
    ]
   },
@@ -3716,6 +4102,22 @@
    ]
   },
   {
+   "key": "forslagtilstøjvold(4m.høj,avejside,a~10naboside)",
+   "n": 1,
+   "cards": [
+    {
+     "src": "/assets/evidence/anmodning-om-tilsynssag/2fd96f64abaa.webp",
+     "w": 968,
+     "h": 682,
+     "focus": 0.5,
+     "page": 1,
+     "file": "2019-landsskabstrategi.pdf",
+     "pdf": "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf#page=1",
+     "quote": "Forslag til støjvold (4 m. høj, a2 vejside, a5-10 naboside)"
+    }
+   ]
+  },
+  {
    "key": "grundetvisuellestøjgenerbørdæmningsanlæg,derliggerhævetoverterræn,skærmesmedbeplantningtætpåbyområder.",
    "n": 0,
    "cards": [
@@ -3824,6 +4226,22 @@
      "file": "2025-08-notat-redegørelse-for-beplantning.pdf",
      "pdf": "https://aarhusworks.com/assets/giber-ringvej/2025-08-notat-redegørelse-for-beplantning.pdf#page=4",
      "quote": "formegentlig fravalgt af økonomiske årsager"
+    }
+   ]
+  },
+  {
+   "key": "byområdeterikkebelastetafstøj",
+   "n": 1,
+   "cards": [
+    {
+     "src": "/assets/evidence/anmodning-om-tilsynssag/ba3c54560eb9.webp",
+     "w": 921,
+     "h": 663,
+     "focus": 0.5,
+     "page": 1,
+     "file": "2019-landsskabstrategi.pdf",
+     "pdf": "https://aarhusworks.com/assets/giber-ringvej/2019-landsskabstrategi.pdf#page=1",
+     "quote": "Byområdet er ikke belastet af støj"
     }
    ]
   },
@@ -5278,6 +5696,49 @@
    "card": true
   },
   {
+   "key": "forslagtilstøjvold(4m.høj,avejside,a~10naboside)",
+   "n": 0,
+   "quote": "Forslag til støjvold (4 m. høj, a2 vejside, a5-10 naboside)",
+   "state": "ok",
+   "src": "2019-landsskabstrategi.pdf",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "støjdæmpningiformafanlæg2skråning",
+   "n": 0,
+   "quote": "Støjdæmpning i form af anlæg 2-skråning",
+   "state": "ok",
+   "card": true,
+   "note": "kort fra nærmeste henvisning før citatet i afsnittet"
+  },
+  {
+   "key": "byområdeterikkebelastetafstøj",
+   "n": 0,
+   "quote": "Byområdet er ikke belastet af støj",
+   "state": "ok",
+   "card": true,
+   "note": "kort fra nærmeste henvisning før citatet i afsnittet"
+  },
+  {
+   "key": "vejensydformårsleterdelvistnedgravetogatdetreducererstøjensåvæsentligt,atderikkeerbehovforyderligeredæmpning",
+   "n": 1,
+   "quote": "vejen syd for Mårslet er delvist nedgravet og at det reducerer støjen så væsentligt, at der ikke er behov for …",
+   "state": "ok",
+   "src": "2016-06-09-mtm-tu-notat.pdf, s. 6",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "derhæverskråningstoppen1meter",
+   "n": 0,
+   "quote": "der hæver skråningstoppen 1 meter",
+   "state": "ok",
+   "src": "2026-03-ramboell-kommentering-af-faktaark.pdf, s. 4",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
    "key": "tilskudtilstøjdæmpningaffacaderpåboligerbelastetmedmereend58db",
    "n": 0,
    "quote": "Tilskud til støjdæmpning af facader på boliger belastet med mere end 58 dB",
@@ -5574,6 +6035,110 @@
    "card": true
   },
   {
+   "key": "forberingbedervejen,samtalleforlagtevejeerderstilletkravomatbrugestøjreducerendebelægningsrs.påøvrigevejeerderforudsatanvendelseafsma.",
+   "n": 0,
+   "quote": "For Bering-Beder vejen, samt alle forlagte veje er der stillet krav om at bruge Støjreducerende belægning SRS. På …",
+   "state": "ok",
+   "src": "2019-01-08-ramboell-forudsaetningsnotat-stoejberegninger.pdf, s. 2",
+   "note": "kontrolleret manuelt: Kontrolleret 2026-11-02 mod dommens s. 37, hvor Rambølls forudsætningsnotat af 8. januar 2019 er indsat som billede (afsnittet \"Vejbelægning\")."
+  },
+  {
+   "key": "belægningstyperneerindregnetioverensstemmelsemedrapport434,2013",
+   "n": 0,
+   "quote": "Belægningstyperne er indregnet i overensstemmelse med Rapport 434, 2013",
+   "state": "ok",
+   "note": "kontrolleret manuelt: Kontrolleret 2026-11-02 mod dommens s. 37 (billede af forudsætningsnotatet). Sætningen fortsætter: \"Håndbog Nord2000\"."
+  },
+  {
+   "key": "enstøjdæmpendeeffektpå2,4dbigennemsnitoverbelægningenslevetid",
+   "n": 0,
+   "quote": "en støjdæmpende effekt på 2,4 dB i gennemsnit over belægningens levetid",
+   "state": "ok",
+   "src": "2020-04-01-vejdirektoratet-konsekvenser-srs-erstatning-facadeisolering.pdf, s. 1",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "1,3dbigennemsnitoverbelægningenslevetid",
+   "n": 0,
+   "quote": "1,3 dB i gennemsnit over belægningens levetid",
+   "state": "ok",
+   "src": "2020-04-01-vejdirektoratet-konsekvenser-srs-erstatning-facadeisolering.pdf, s. 1",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "dereriberegningerbenyttetendlroad=1,0db.",
+   "n": 0,
+   "quote": "Der er i beregninger benyttet en dLRoad = -1,0 dB.",
+   "state": "ok",
+   "src": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf, s. 1",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "kvsregnessomensma(+0,6)",
+   "n": 0,
+   "quote": "KVS regnes som en SMA8 (+0,6)",
+   "state": "ok",
+   "src": "2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf, s. 1",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "ogsågælderkvs?",
+   "n": 0,
+   "quote": "også gælder KVS?",
+   "state": "ok",
+   "src": "2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf, s. 1",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "retvisendeudfradepåberegningstidspunktetgældenderetningslinjer",
+   "n": 0,
+   "quote": "retvisende ud fra de på beregningstidspunktet gældende retningslinjer",
+   "state": "ok",
+   "src": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf, s. 2",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "[d]etteerikkeenfejliberegningerne",
+   "n": 0,
+   "quote": "[d]ette er ikke en fejl i beregningerne",
+   "state": "ok",
+   "src": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf, s. 2",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "underestimeretrafikstøjniveauetmedknap1dblden",
+   "n": 0,
+   "quote": "underestimere trafikstøjniveauet med knap 1 dB Lden",
+   "state": "ok",
+   "card": true,
+   "note": "kort fra nærmeste henvisning før citatet i afsnittet"
+  },
+  {
+   "key": "iområdetmellem0,2og0,6",
+   "n": 0,
+   "quote": "i området mellem 0,2 og 0,6",
+   "state": "ok",
+   "src": "2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf, s. 49",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "nogenlundesammeeffekt",
+   "n": 0,
+   "quote": "nogenlunde samme effekt",
+   "state": "ok",
+   "src": "2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf, s. 48",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
    "key": "[p]ånyevejstrækningerer...regnetmednyogmindrestøjendeasfaltbelægning",
    "n": 0,
    "quote": "[p]å nye vejstrækninger er … regnet med ny og mindre støjende asfaltbelægning",
@@ -5764,7 +6329,7 @@
   },
   {
    "key": "nogenlundesammeeffekt",
-   "n": 0,
+   "n": 1,
    "quote": "nogenlunde samme effekt",
    "state": "ok",
    "src": "2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf, s. 48",
@@ -5790,6 +6355,15 @@
    "card": true
   },
   {
+   "key": "ensideeffektafdennetypeslidlager,atdetogsåharenstøjreducerendeeffekt",
+   "n": 0,
+   "quote": "En sideeffekt af denne type slidlag er, at det også har en støjreducerende effekt",
+   "state": "ok",
+   "src": "Projekteringsmøde 23-01-2019.pdf, s. 6",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
    "key": "ganskehurtigtaftagende",
    "n": 0,
    "quote": "ganske hurtigt aftagende",
@@ -5801,6 +6375,32 @@
   {
    "key": "enlængerevarendestøjreducerendeeffekt",
    "n": 0,
+   "quote": "en længerevarende støjreducerende effekt",
+   "state": "ok",
+   "src": "2026-03-ramboell-kommentering-af-faktaark.pdf, s. 3",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "tildetailogudbudsfasen",
+   "n": 0,
+   "quote": "til detail- og udbudsfasen",
+   "state": "ok",
+   "card": true,
+   "note": "kort fra nærmeste henvisning før citatet i afsnittet"
+  },
+  {
+   "key": "ganskehurtigtaftagende",
+   "n": 1,
+   "quote": "ganske hurtigt aftagende",
+   "state": "ok",
+   "src": "2026-03-ramboell-kommentering-af-faktaark.pdf, s. 3",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "enlængerevarendestøjreducerendeeffekt",
+   "n": 1,
    "quote": "en længerevarende støjreducerende effekt",
    "state": "ok",
    "src": "2026-03-ramboell-kommentering-af-faktaark.pdf, s. 3",
@@ -5844,11 +6444,29 @@
    "card": true
   },
   {
+   "key": "bevarerdestøjreducerendeegenskaberihøjeregrad",
+   "n": 0,
+   "quote": "bevarer de støjreducerende egenskaber i højere grad",
+   "state": "ok",
+   "src": "2024-09-03-GRG-spoergsmaal-til-mtm.pdf, s. 1",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
    "key": "egenskabernemidtibelægningenslevetid",
    "n": 0,
    "quote": "egenskaberne midt i belægningens levetid",
    "state": "ok",
    "src": "2013-vejdirektoratet-rapport-434-haandbog-nord2000.pdf, s. 13",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "kvsbelægningensvarerstøjmæssigttiletalmindeligtsmaslidlag",
+   "n": 0,
+   "quote": "KVS-belægningen svarer støjmæssigt til et almindeligt SMA8 slidlag",
+   "state": "ok",
+   "src": "2026-04-afklaringsnotat-1-vvm-giber-ringvej.pdf, s. 6",
    "note": "ved henvisningen",
    "card": true
   },
@@ -6328,6 +6946,14 @@
    "card": true
   },
   {
+   "key": "forslagtilstøjvold(4m.høj,avejside,a~10naboside)",
+   "n": 1,
+   "quote": "Forslag til støjvold (4 m. høj, a2 vejside, a5-10 naboside)",
+   "state": "ok",
+   "card": true,
+   "note": "kort fra nærmeste henvisning før citatet i afsnittet"
+  },
+  {
    "key": "grundetvisuellestøjgenerbørdæmningsanlæg,derliggerhævetoverterræn,skærmesmedbeplantningtætpåbyområder.",
    "n": 0,
    "quote": "Grundet visuelle støjgener bør dæmningsanlæg, der ligger hævet over terræn, skærmes med beplantning tæt på byområder.",
@@ -6441,6 +7067,15 @@
    "src": "2013-vvm.pdf, s. 244",
    "note": "ved henvisningen",
    "card": true
+  },
+  {
+   "key": "byområdeterikkebelastetafstøj",
+   "n": 1,
+   "quote": "Byområdet er ikke belastet af støj",
+   "state": "ok",
+   "src": "2019-05-27-landzonetilladelse-stoejvold-nymarksvej.pdf",
+   "card": true,
+   "note": "kort fra nærmeste henvisning før citatet i afsnittet"
   },
   {
    "key": "dyrkningsskråninger",
@@ -7165,6 +7800,15 @@
    "card": true
   },
   {
+   "key": "støjreducerendeegenskaber",
+   "n": 0,
+   "quote": "støjreducerende egenskaber",
+   "state": "ok",
+   "src": "2026-03-ramboell-kommentering-af-faktaark.pdf, s. 3",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
    "key": "genbesøgedenopgørelsemedafsætiborgerenspåstande/spørgsmål",
    "n": 0,
    "quote": "genbesøge den opgørelse med afsæt i borgerens påstande/spørgsmål",
@@ -7250,6 +7894,24 @@
    "state": "ok",
    "card": true,
    "note": "kort fra det eneste citerede dokument, der indeholder citatet"
+  },
+  {
+   "key": "hardogikkeværetsærskiltopgjort",
+   "n": 0,
+   "quote": "har dog ikke været særskilt opgjort",
+   "state": "ok",
+   "src": "2025-01-mtm-redegoerelse-2.pdf, s. 1",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "aleneetudtrykforetestimat",
+   "n": 0,
+   "quote": "alene et udtryk for et estimat",
+   "state": "ok",
+   "src": "2025-01-mtm-redegoerelse-2.pdf, s. 1",
+   "note": "ved henvisningen",
+   "card": true
   },
   {
    "key": "redegørelseforbeplantning",
@@ -7645,6 +8307,32 @@
    "quote": "Vejledning om håndhævelse af Miljøbeskyttelsesloven",
    "state": "ok",
    "src": "2005-miljoestyrelsen-vejledning-6-haandhaevelse-miljoebeskyttelsesloven.pdf",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "beringbedervejen.forudsætningsnotatforstøjberegninger",
+   "n": 0,
+   "quote": "Bering – Beder vejen. Forudsætningsnotat for støjberegninger",
+   "state": "ok",
+   "src": "2019-01-08-ramboell-forudsaetningsnotat-stoejberegninger.pdf",
+   "note": "titlen på et bilag i bilagslisten"
+  },
+  {
+   "key": "giberringvejtrafikstøj",
+   "n": 0,
+   "quote": "Giber Ringvej – trafikstøj",
+   "state": "ok",
+   "src": "2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "fw:giberringvej;notat,kontrol,støjmåling",
+   "n": 0,
+   "quote": "FW: Giber Ringvej; Notat, kontrol, støjmåling",
+   "state": "ok",
+   "src": "2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf",
    "note": "ved henvisningen",
    "card": true
   }

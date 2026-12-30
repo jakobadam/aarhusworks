@@ -729,6 +729,21 @@
     "n": 0
    }
   ],
+  "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf#page=1|0": [
+   {
+    "src": "/assets/evidence/anmodning-om-tilsynssag-tillaeg/8d4989cd7199.webp",
+    "w": 1047,
+    "h": 271,
+    "focus": 0.597,
+    "page": 1,
+    "file": "2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf",
+    "pdf": "https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf#page=1",
+    "quote": "KVS regnes som en SMA8 (+0,6)",
+    "anchor": "kvsregnessomensma(+0,6)",
+    "key": "kvsregnessomensma(+0,6)",
+    "n": 0
+   }
+  ],
   "https://aarhusworks.com/assets/giber-ringvej/2025-04-07-dom-retten-i-aarhus-bs-38128-2021-arh.pdf#page=45|0": [
    {
     "src": "/assets/evidence/anmodning-om-tilsynssag-tillaeg/07242819bae8.webp",
@@ -1974,6 +1989,15 @@
    "quote": "det vurderes, at KVS støjmæssigt svarer til en SMA8 standard belægningskorrektion",
    "state": "ok",
    "src": "2024-05-03-cowi-vejdirektoratet-marselis-tunnel-stoejnotat.pdf, s. 18",
+   "note": "ved henvisningen",
+   "card": true
+  },
+  {
+   "key": "kvsregnessomensma(+0,6)",
+   "n": 0,
+   "quote": "KVS regnes som en SMA8 (+0,6)",
+   "state": "ok",
+   "src": "2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf, s. 1",
    "note": "ved henvisningen",
    "card": true
   },

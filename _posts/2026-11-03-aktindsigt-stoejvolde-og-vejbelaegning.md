@@ -1,13 +1,13 @@
 ---
-title: "Anmodning om aktindsigt: støjvolde og vejbelægning, Giber Ringvej"
+title: "Anmodning om aktindsigt: støjvolde, støjberegninger og vejbelægning, Giber Ringvej"
 description: 'Hvad ligger der bag støjvoldene og støjberegningerne, og hvilken vejbelægning blev der lagt? Aktindsigt til Aarhus Kommune.'
 ---
 
-> Kommunen har sendt et delsvar på punkt 1–3 om voldene. Se [oversigten over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.md %}). Kommunen forventer, at behandlingen løber ind i 2027. Fristen efter miljøoplysningsloven er den 3. januar 2027. Se [rykker og kvittering](#rykker-og-kvittering).
+> Status: delvist besvaret. Kommunen svarede på punkterne om voldene den 11. december (se [oversigten over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/oversigt-over-volde.md %})) og udleverede den 16. december forudsætningsnotatet og korrespondancen om genberegning. Beregningerne og SoundPLAN-filerne vil kommunen sende på et USB-stik. Forudsætningerne for 2023 og alle punkter om vejbelægningen står åbne. Fristen efter miljøoplysningsloven er den 3. januar 2027. Se [svar fra kommunen](#svar-fra-kommunen) nederst.
 >
 > Aktindsigt 1 af 3:
 >
-> 1. **Støjvolde og vejbelægning (3. november)**
+> 1. **Støjvolde, støjberegninger og vejbelægning (3. november)**
 > 2. [Opfølgningen på byrådsbeslutningen af 2016 (7. november)]({% post_url 2026-11-07-aktindsigt-opfoelgning-byraadsbeslutning-2016 %})
 > 3. [Støjskærme og støjvold ved Kolt og Mårslet (9. november)]({% post_url 2026-11-09-aktindsigt-stoejskaerme-og-stoejvold-kolt-maarslet %})
 
@@ -83,9 +83,32 @@ På vegne af Giber Ringvej Gruppen
 >
 > I vil få nærmere besked derom, når vores håndteringssystem har registreret aktindsigterne.
 
-## Foreløbigt svar fra kommunen
-{: #foreloebigt-svar}
+<a id="foreloebigt-svar"></a>
 
-Den 11. december 2026 sendte kommunen et delsvar på punkt 1–3 om voldene: syv ansøgninger om landzonetilladelse for S1–S7 og seks links. Punkt 4–11 er ikke besvaret. [Kommunens svar]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/mail-1-volde.md %})
+## Svar fra kommunen
 
-Hvilke dokumenter vi har for hver af voldene, og hvad kommunen stadig mangler at udlevere, står i [oversigten over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.md %}).
+### Første udlevering, 11. december 2026 (voldene)
+
+Kommunen sendte et delsvar på punkterne om voldene: syv ansøgninger om landzonetilladelse for S1–S7 og seks links. [Kommunens svar]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/mail-1-volde.md %})
+
+Hvilke dokumenter vi har for hver af voldene, og hvad kommunen stadig mangler at udlevere, står i [oversigten over voldene]({% link assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/oversigt-over-volde.md %}).
+
+### Anden udlevering, 16. december 2026 (støjberegningerne)
+
+**Dato:** 16. december 2026 kl. 9.13  
+**Fra:** Aarhus Kommune, Teknik og Miljø, Aktindsigter  
+**Emne:** Aktindsigt: Støjvolde, støjskærme, støjdæmpning og vejbelægning, Giber Ringvej
+
+Kommunen gengiver punkterne fra anmodningen og har tilføjet sit svar til sidst i hvert punkt. Her står kun de tilføjede svar:
+
+> Hermed næste etape af dokumenter og svar på dine spørgsmål i aktindsigten.
+
+| Støjberegningerne | Kommunens svar | Udleveret |
+|---|---|---|
+| 1. Forudsætningsnotatet af 8. januar 2019 | *"Vedhæftet."* | [Rambøll, forudsætningsnotat for støjberegninger, 8. januar 2019](https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2019-01-08-ramboell-forudsaetningsnotat-stoejberegninger.pdf) (4 sider, heraf 2 kort med trafiktællinger) |
+| 2. Korrektionen for vejbelægning i 2019-beregningerne | *"Har brug for en adresse de kan sendes til da filerne er så store at de skal på et USB stik."* | Intet endnu |
+| 3. Forudsætningerne for støjberegningerne i 2023 | *"Vedhæftet."* | Ingen af de vedhæftede filer angår støjkortene fra 2023 |
+| 4. SoundPLAN-modellen fra 2019 og 2023 | *"Har brug for en adresse de kan sendes til da filerne er så store at de skal på et USB stik."* | Intet endnu |
+| 5. Genberegning eller vurdering efter KVS eller nedjusteringen af SRS | *"Vedhæftet."* | [Mail fra Rambøll til forvaltningen, 26. januar 2023](https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.pdf) ([.msg](https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-26-mail-fw-giber-ringvej-notat-kontrol-stoejmaaling.msg)) med tråden tilbage til 16. januar 2023, og dens bilag: [VM acoustics, *"Giber Ringvej – trafikstøj"*, 24. januar 2023](https://aarhusworks.com/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/2023-01-24-vm-acoustics-vurdering-af-stoejmodel.pdf) |
+
+Punkterne om vejbelægningen er ikke besvaret endnu. Der er ikke truffet afgørelse om de dele, der ikke er udleveret.

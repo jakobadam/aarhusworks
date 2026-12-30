@@ -80,7 +80,7 @@ Indtil da: tak for de nye striber. Det er en lille, men kærkommen forbedring.
 
 - [Vores referat af mødet med forvaltningen og rådmanden den 8. april 2026](https://aarhusworks.com/assets/giber-ringvej/2026-04-referat-GRG-og-MTM.txt)
 - Vores tre anmodninger om aktindsigt:
-    1. [Støjvolde og vejbelægning]({% post_url 2026-11-03-aktindsigt-stoejvolde-og-vejbelaegning %})
+    1. [Støjvolde, støjberegninger og vejbelægning]({% post_url 2026-11-03-aktindsigt-stoejvolde-og-vejbelaegning %})
     2. [Byrådets beslutning fra 2016 om de 20 mio. kr.]({% post_url
        2026-11-07-aktindsigt-opfoelgning-byraadsbeslutning-2016 %})
     3. [Støjskærme og støjvold ved Kolt og Mårslet]({% post_url

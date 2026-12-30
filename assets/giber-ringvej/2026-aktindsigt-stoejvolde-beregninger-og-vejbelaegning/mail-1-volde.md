@@ -1,7 +1,8 @@
 ---
 layout: page
 title: "Kommunens delsvar af 11. december 2026 om voldene"
-permalink: /assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/mail-1-volde.html
+permalink: /assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/mail-1-volde.html
+redirect_from: /assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/mail-1-volde.html
 ---
 
 **Dato:** 11. december 2026  

@@ -7,7 +7,7 @@ description: 'Byrådets ramme på ca. 20 mio. kr. byggede på støjskærme og fa
 >
 > Aktindsigt 2 af 3:
 >
-> 1. [Støjvolde og vejbelægning (3. november)]({% post_url 2026-11-03-aktindsigt-stoejvolde-og-vejbelaegning %})
+> 1. [Støjvolde, støjberegninger og vejbelægning (3. november)]({% post_url 2026-11-03-aktindsigt-stoejvolde-og-vejbelaegning %})
 > 2. **Opfølgningen på byrådsbeslutningen af 2016 (7. november)**
 > 3. [Støjskærme og støjvold ved Kolt og Mårslet (9. november)]({% post_url 2026-11-09-aktindsigt-stoejskaerme-og-stoejvold-kolt-maarslet %})
 

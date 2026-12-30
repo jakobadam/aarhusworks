@@ -1,7 +1,8 @@
 ---
 layout: page
 title: "Støjvolde ved Giber Ringvej: dokumenter vi har og mangler"
-permalink: /assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.html
+permalink: /assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/oversigt-over-volde.html
+redirect_from: /assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/oversigt-over-volde.html
 css:
   - /assets/css/oversigt.css
 ---
@@ -93,13 +94,13 @@ Vi har søgt i Plandata.dk efter kommunens landzonetilladelser fra 2019–2023 p
 [nymarks-ans]: {{ site.url }}/assets/giber-ringvej/2022-09-14-screeningafgoerelse-jordvold-nymarksvej.pdf#page=25
 [beder-kort]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V10-beder-jordudsaetning-vvm-screening-2020-04-27.pdf#page=26
 [beder-afg]: {{ site.url }}/assets/giber-ringvej/stoejvolde/V10-beder-jordudsaetning-vvm-screening-2020-04-27.pdf#page=1
-[s1]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S1-3.pdf
-[s2]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S2.pdf
-[s3]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S3.pdf
-[s4]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S4-3.pdf
-[s5]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S5-2.pdf
-[s6]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S6-3.pdf
-[s7]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S7-2.pdf
+[s1]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S1-3.pdf
+[s2]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S2.pdf
+[s3]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S3.pdf
+[s4]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S4-3.pdf
+[s5]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S5-2.pdf
+[s6]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S6-3.pdf
+[s7]: {{ site.url }}/assets/giber-ringvej/2026-aktindsigt-stoejvolde-beregninger-og-vejbelaegning/Ans%C3%B8gning_Landzonetilladelse_Bering-Beder_St%C3%B8jvolde_S7-2.pdf
 [lz862]: {{ site.url }}/assets/giber-ringvej/stoejvolde/S1-landzonetilladelse-2019-05-27-201901862-torshoejvaenget-190-4b-kolt-by.pdf
 [lz863]: {{ site.url }}/assets/giber-ringvej/stoejvolde/S1-landzonetilladelse-2019-05-27-201901863-torshoejvaenget-15-12a-bering-by.pdf
 [lz864]: {{ site.url }}/assets/giber-ringvej/stoejvolde/S1-landzonetilladelse-2019-05-27-201901864-beringvej-30-10p-bering-by.pdf
